@@ -1,0 +1,11 @@
+ipykernel
+pip
+duckdb>=1.4,<2
+jupysql
+duckdb-engine
+pandas
+pyarrow
+numpy
+matplotlib
+nbclient
+nbformat
